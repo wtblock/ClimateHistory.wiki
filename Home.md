@@ -58,13 +58,31 @@ The column names and their description are as follows:
 1. Minimum - the average minimum temperature in degrees F. 
 1. Average - the average temperature in degrees F.
 1. %>90 - the percentage of maximum readings greater than 90 degrees F.
-1. %>95 - the percentage of maximum readings greater than 90 degrees F.
-1. %>100 - the percentage of maximum readings greater than 90 degrees F.
-1. %>105 - the percentage of maximum readings greater than 90 degrees F.
-1. %>110 - the percentage of maximum readings greater than 90 degrees F.
-1. %>120 - the percentage of maximum readings greater than 90 degrees F.
-1. %>125 - the percentage of maximum readings greater than 90 degrees F.
+1. %>95 - the percentage of maximum readings greater than 95 degrees F.
+1. %>100 - the percentage of maximum readings greater than 100 degrees F.
+1. %>105 - the percentage of maximum readings greater than 105 degrees F.
+1. %>110 - the percentage of maximum readings greater than 110 degrees F.
+1. %>120 - the percentage of maximum readings greater than 120 degrees F.
+1. %>125 - the percentage of maximum readings greater than 125 degrees F.
 
+### Some Possible Excel Charts
 
+Percent of temperatures Above 90 degrees F:
+> ![image](https://user-images.githubusercontent.com/44687173/155849628-dbe3eb4a-1a58-422c-8478-cc00165ef7c5.png)
 
+Average temperature in degrees F:
+> ![image](https://user-images.githubusercontent.com/44687173/155849692-4a15ac6c-0c08-471c-b03f-6f24ad401c2f.png)
 
+Number of stations:
+> ![image](https://user-images.githubusercontent.com/44687173/155849714-e232fcdf-c9e1-49dc-b637-a29d2a6514f0.png)
+
+Number of readings:
+> ![image](https://user-images.githubusercontent.com/44687173/155849732-d0038b81-7f3e-4d6a-a7bf-78c529a02f61.png)
+
+## Conclusion
+
+Being an engineer, looking at data is important to me and with all of the talk about climate change, I wanted to see what the data looks like firsthand.
+
+If you read the "readme.txt" from the site, you will see there are flags next to each temperature measurement. Currently I am reading the flags, but I am not processing that information until I have a better understanding of them. When I refer to "valid" data above, I am ignoring temperatures with a value of -9999 that is defined as missing data.
+
+***

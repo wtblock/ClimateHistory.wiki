@@ -24,3 +24,8 @@ After extracting the archives, the directory structure should look like this:
 
 > ![image](https://user-images.githubusercontent.com/44687173/155848322-078cd7ce-952c-4029-aecd-ecd3dfb895c5.png)
 
+## Running the Program
+
+From the command prompt, change the directory to your working folder and run the program like this:
+
+> ![image](https://user-images.githubusercontent.com/44687173/155848493-774e4a06-33e3-43c9-ad86-8c286abeea40.png)

@@ -36,5 +36,12 @@ When the program first starts running, the year and station names being processe
 
 Redirecting the output is the goal in order to create a comma separated value file that can be opened by Excel, so the command line should be modified like this:
 
-> ClimateHistory . > "Climate History Since 1895.CSV"
+> ClimateHistory . > "Climate History From 1895.CSV"
+
+## Opening the Data in Excel
+
+The name of the file you redirect to can be anything you choose, but I named mine to be from 1895 because the earlier year's data is pretty sparse and after I opened in Excel, I deleted earlier years. Here is what the resulting file looks like:
+
+> ![image](https://user-images.githubusercontent.com/44687173/155849174-0746b8fa-014e-4af1-842f-e7d365cb62dd.png)
+
 

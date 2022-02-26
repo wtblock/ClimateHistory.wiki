@@ -115,3 +115,8 @@ Quality Controlled Adjusted (QCA) QC Flags:
 > A = alternative method of adjustment used.
 
 > M = values with a non-blank quality control flag in the "qcu" dataset are set to missing the adjusted dataset and given an "M" quality control flag.
+
+## Class Image
+
+![image](https://user-images.githubusercontent.com/44687173/155827226-7001348b-d2fc-4386-8d70-56169e41a735.png)
+

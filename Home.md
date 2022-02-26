@@ -31,25 +31,33 @@ Each line of text from each of these files is formatted by column positions
 and the constructor of this class parses a line of that text into the 
 properties of this class.
 
-constructor given a source line of text, the starting position of
+The constructor is given a source line of text, the starting position of
 a temperature value in the source line, and the type of measurement:
-maximum, minimum, or average values:
 
-a source line looks like this:
+> 1. maximum, 
+> 2. minimum, or 
+> 3. average values. 
+
+A source line contains a station ID, the year of the reading and 12 monthly temperature data and looks like this:
 
 	Station ID  Year Temp 1  Temp 2   ...  Temp 12
 	USH00011084 1900 -9999    -9999   ...  2067a 3
+
+The meaning of the temperature values is based on the measurement type and can be average, maximum, or minimum temperatures for the entire month.
 
 ## NOTES: 
 Values of -9999 represent missing temperatures.
 
 Each temperature is either a maximum, minimum, or average temperature depending on the extension of the file:
 
-		tmax, tmin, or tavg
+> 1. .tmax, 
+> 2. .tmin, or 
+> 3. .tavg
 
 This class only stores a single temperature based on the starting position in the source line.
 
 Flags - there are 3 characters following the temperatures that represent flags for: 
+
 > 1. Data Measurement, 
 > 2. Quality Control, and 
 > 3. Data Source:

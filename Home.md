@@ -44,4 +44,27 @@ The name of the file you redirect to can be anything you choose, but I named min
 
 > ![image](https://user-images.githubusercontent.com/44687173/155849174-0746b8fa-014e-4af1-842f-e7d365cb62dd.png)
 
+### Column Descriptions
+
+The column names and their description are as follows:
+
+1. Year - the year the data was acquired.
+1. Max Stat - the number of maximum stations.
+1. Min Stat - the number of minimum stations.
+1. Avg Stat - the number of average stations.
+1. Max Read - the number of valid maximum readings.
+1. Min Read - the number of valid minimum readings.
+1. Maximum - the average maximum temperature in degree F.
+1. Minimum - the average minimum temperature in degrees F. 
+1. Average - the average temperature in degrees F.
+1. %>90 - the percentage of maximum readings greater than 90 degrees F.
+1. %>95 - the percentage of maximum readings greater than 90 degrees F.
+1. %>100 - the percentage of maximum readings greater than 90 degrees F.
+1. %>105 - the percentage of maximum readings greater than 90 degrees F.
+1. %>110 - the percentage of maximum readings greater than 90 degrees F.
+1. %>120 - the percentage of maximum readings greater than 90 degrees F.
+1. %>125 - the percentage of maximum readings greater than 90 degrees F.
+
+
+
 

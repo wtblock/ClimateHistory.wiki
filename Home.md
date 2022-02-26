@@ -4,3 +4,9 @@ This is a simple command line program to import climate history data and to gene
 
 > ![image](https://user-images.githubusercontent.com/44687173/155847064-296e369d-8f87-4835-968a-8983323e5646.png)
 
+## How to Download Data
+
+The data can be accessed via from the U. S. Historical Climate Network (USHCN):
+
+> [U. S. Historical Climate Network (USHCN)](https://www.ncei.noaa.gov/pub/data/ushcn/v2.5/)
+

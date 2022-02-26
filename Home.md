@@ -17,5 +17,10 @@ The page looks like this:
 Choose a working folder on your computer to download the files:
 
 1. The file "ushcn-v2.5-stations.txt" lists all of the stations being used in the data files and their locations. Click on the link to that file to open it with your web browser and then save it to your working folder.
-1. The data files are archived as .tar files inside of a .gz (gzip) file, which requires two extractions: extracting the .tar file from the .gz file and then extracting the data folders from the .tar file. I use a free utility called 7-Zip to do both extractions, but there are numerous utilities which can be used.
-1. 
+1. The data files are archived as .tar files inside of a .gz (gzip) file, which **requires two extractions**: extracting the .tar file from the .gz file and then extracting the data folders from the .tar file. I use a free utility called 7-Zip to do both extractions, but there are numerous utilities which can be used.
+1. Three .gz files need to be loaded and I used these three: **"ushcn.tmax.latest.raw.tar.gz", "ushcn.tmin.latest.raw.tar.gz", and "ushcn.tavg.latest.raw.tar.gz".** The "raw" indicates the data has had no processing and they represent more than 100 years of maximum, minimum, and average data respectively. The "tob" and "FLs.52j" files can also be opened, but they should not all be in the same working folder because they all contain the same information.
+
+After extracting the archives, the directory structure should look like this:
+
+> ![image](https://user-images.githubusercontent.com/44687173/155848322-078cd7ce-952c-4029-aecd-ecd3dfb895c5.png)
+

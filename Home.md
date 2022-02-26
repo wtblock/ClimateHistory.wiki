@@ -118,5 +118,11 @@ Quality Controlled Adjusted (QCA) QC Flags:
 
 ## Class Image
 
-![image](https://user-images.githubusercontent.com/44687173/155827226-7001348b-d2fc-4386-8d70-56169e41a735.png)
+This class is fundamental object for storing a single month of temperature data. The temperature is stored in a single property called Centigrade below:
+
+> ![image](https://user-images.githubusercontent.com/44687173/155827389-d6bec190-8332-43e3-a427-5258b5b1c356.png)
+
+These objects are stored in the CStationYear class as an array of 12 months and represents all of the measurements taken in a year by a single station.
+
+***
 

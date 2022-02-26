@@ -10,3 +10,7 @@ The data can be accessed via from the U. S. Historical Climate Network (USHCN):
 
 > [U. S. Historical Climate Network (USHCN)](https://www.ncei.noaa.gov/pub/data/ushcn/v2.5/)
 
+The page looks like this:
+
+> ![image](https://user-images.githubusercontent.com/44687173/155847493-81669250-5255-49f3-9481-8b0de703492a.png)
+

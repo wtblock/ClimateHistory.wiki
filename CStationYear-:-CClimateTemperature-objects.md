@@ -60,7 +60,7 @@ https://www.ncei.noaa.gov/pub/data/ushcn/v2.5/
 
 The CStationYear class is a collection of 12 CClimateTemperature objects representing one year of data for a single station:
 
-![image](https://user-images.githubusercontent.com/44687173/155827898-24af7c17-ad77-4d8a-b059-08a9c6f76c34.png)
+> ![image](https://user-images.githubusercontent.com/44687173/155827898-24af7c17-ad77-4d8a-b059-08a9c6f76c34.png)
 
 The temperatures are stored in the m_arrMonts member variable and accessed by the Month property.
 

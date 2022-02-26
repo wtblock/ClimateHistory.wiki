@@ -1,1 +1,1 @@
-Welcome to the ClimateHistory wiki!
+# Welcome to the ClimateHistory wiki!

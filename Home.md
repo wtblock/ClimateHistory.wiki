@@ -29,3 +29,12 @@ After extracting the archives, the directory structure should look like this:
 From the command prompt, change the directory to your working folder and run the program like this:
 
 > ![image](https://user-images.githubusercontent.com/44687173/155848493-774e4a06-33e3-43c9-ad86-8c286abeea40.png)
+
+If CommandHistory.EXE is not in your path, you will need to enter the full pathname to the program. The first parameter is "." in this case because we changed the directory to the location of the data. The second parameter is not required because the "ushcn-v2.5-stations.txt" text file is the default name.
+
+When the program first starts running, the year and station names being processed will scroll by and will repeat three time for each of the folders. Since there are 1218 stations and roughly 130 years of data in each of the three folders, that works out to be 1218 x 130 x 3 = 475,000 files roughly which will need to be opened and parsed. After all of the data files have scrolled by, the CSV data will be output on the screen unless you redirect that output to a file. 
+
+Redirecting the output is the goal in order to create a comma separated value file that can be opened by Excel, so the command line should be modified like this:
+
+> ClimateHistory . > "Climate History Since 1895.CSV"
+

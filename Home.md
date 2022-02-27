@@ -6,7 +6,7 @@ This is a simple Windows command line program to import climate history data fro
 
 ## How to Download Data
 
-The data can be accessed via from the U. S. Historical Climate Network (USHCN):
+The data can be accessed from the U. S. Historical Climate Network (USHCN):
 
 > [U. S. Historical Climate Network (USHCN)](https://www.ncei.noaa.gov/pub/data/ushcn/v2.5/)
 

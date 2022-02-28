@@ -54,6 +54,7 @@ The column names and their description are as follows:
 1. Avg Stat - the number of average stations.
 1. Max Read - the number of valid maximum readings.
 1. Min Read - the number of valid minimum readings.
+1. Avg Read - the number of valid average readings.
 1. Maximum - the average maximum temperature in degree F.
 1. Minimum - the average minimum temperature in degrees F. 
 1. Average - the average temperature in degrees F.

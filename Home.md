@@ -68,17 +68,29 @@ The column names and their description are as follows:
 
 ### Some Possible Excel Charts
 
-Percent of temperatures Above 90 degrees F:
-> ![image](https://user-images.githubusercontent.com/44687173/155849628-dbe3eb4a-1a58-422c-8478-cc00165ef7c5.png)
+> ![image](http://wtblock.org/downloads/USHCN%20Raw%20Data%20Percent%20of%20Days%20Greater%20Than%2090%20DegF.png)
 
-Average temperature in degrees F:
-> ![image](https://user-images.githubusercontent.com/44687173/155849692-4a15ac6c-0c08-471c-b03f-6f24ad401c2f.png)
+> ![image](http://wtblock.org/downloads/USHCN%20Modified%20Data%20Percent%20of%20Days%20Greater%20Than%2090%20DegF.png)
 
-Number of stations:
-> ![image](https://user-images.githubusercontent.com/44687173/155849714-e232fcdf-c9e1-49dc-b637-a29d2a6514f0.png)
+> ![image](http://wtblock.org/downloads/USHCN%20Raw%20Data%20Maximum%20Temperature%20DegF.png)
 
-Number of readings:
-> ![image](https://user-images.githubusercontent.com/44687173/155849732-d0038b81-7f3e-4d6a-a7bf-78c529a02f61.png)
+> ![image](http://wtblock.org/downloads/USHCN%20Modified%20Data%20Maximum%20Temperature%20DegF.png)
+
+> ![image](http://wtblock.org/downloads/USHCN%20Raw%20Data%20Average%20Temperature%20DegF.png)
+
+> ![image](http://wtblock.org/downloads/USHCN%20Modified%20Data%20Average%20Temperature%20DegF.png)
+
+> ![image](http://wtblock.org/downloads/USHCN%20Raw%20Data%20Minimum%20Temperature%20DegF.png)
+
+> ![image](http://wtblock.org/downloads/USHCN%20Modified%20Data%20Minimum%20Temperature%20DegF.png)
+
+### The Last Two Images are Interesting
+
+The images depict the transformation of "raw" data into "FLs.52j" data, which is labeled as "Modified" in these visuals. What is the logical rationale for adjusting the data, specifically lowering all readings prior to the year 2000 and raising all readings post-2000?
+
+> ![image](http://wtblock.org/downloads/USHCN%20Delta%20Maximum%20Temperatures%20Between%20Modified%20and%20Raw%20Data.png)
+
+> ![image](http://wtblock.org/downloads/USHCN%20Delta%20Percent%20of%20Days%20Over%2090%20Degrees%20Fahrenheit%20Between%20Modified%20and%20Raw%20Data.png)
 
 ## Conclusion
 

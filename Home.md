@@ -1,6 +1,6 @@
 # Welcome to the ClimateHistory wiki!
 
-This is a simple Windows command line program to import climate history data from a folder on your computer and to generate a comma separated value (CSV) file which can be opened with Excel. When the program is executed without any parameters, usage information is displayed:
+This Windows command line application imports climate history data from a folder on your computer and generates a comma-separated values (CSV) file, which is compatible with Excel. Executing the program without any parameters will display usage information:
 
 > ![image](https://user-images.githubusercontent.com/44687173/155847064-296e369d-8f87-4835-968a-8983323e5646.png)
 
@@ -20,7 +20,9 @@ Choose a working folder on your computer to download the files:
 1. The data files are archived as .tar files inside of a .gz (gzip) file, which **requires two extractions**: extracting the .tar file from the .gz file and then extracting the data folders from the .tar file. I use a free utility called 7-Zip to do both extractions, but there are numerous utilities which can be used.
 1. Three .gz files need to be loaded and I used these three: **"ushcn.tmax.latest.raw.tar.gz", "ushcn.tmin.latest.raw.tar.gz", and "ushcn.tavg.latest.raw.tar.gz".** The "raw" indicates the data has had no processing and they represent more than 100 years of maximum, minimum, and average data respectively. The "tob" and "FLs.52j" files can also be opened, but they should not all be in the same working folder because they all contain the same information.
 
-After extracting the archives, the directory structure should look like this:
+> **NOTE**: In Windows 11, to prevent dual extraction, right-click the archive file and choose "Extract All..." from the context menu. Windows 11 will detect an embedded archive within another archive and will extract both simultaneously.
+
+After extracting the archives, the directory structure may vary based on the method of extraction. However, the precise structure of the folders is not crucial, as the application will recursively search through all subfolders:
 
 > ![image](https://user-images.githubusercontent.com/44687173/155848322-078cd7ce-952c-4029-aecd-ecd3dfb895c5.png)
 
@@ -42,7 +44,9 @@ Redirecting the output is the goal in order to create a comma separated value fi
 
 The name of the file you redirect to can be anything you choose, but I named mine to be from 1895 because the earlier year's data is pretty sparse and after I opened in Excel, I deleted earlier years. Here is what the resulting file looks like:
 
-> ![image](https://user-images.githubusercontent.com/44687173/155849174-0746b8fa-014e-4af1-842f-e7d365cb62dd.png)
+> ![image](http://wtblock.org/downloads/Screenshot%202024-06-08%20210519.png)
+
+> **NOTE**: The complexity of the workbook above is heightened due to the extraction of both "raw" data and "FLs.52j" data (see "mod" tab above). The intention is to house both data sets within a single workbook to facilitate comparative analysis.
 
 ### Column Descriptions
 

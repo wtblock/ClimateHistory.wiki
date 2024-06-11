@@ -4,6 +4,8 @@ This Windows command line application imports climate history data from a folder
 
 > ![image](https://user-images.githubusercontent.com/44687173/155847064-296e369d-8f87-4835-968a-8983323e5646.png)
 
+> Command line with no parameters will display the usage information
+
 ## How to Download Data
 
 The data can be accessed from the U. S. Historical Climate Network (USHCN):
@@ -13,6 +15,8 @@ The data can be accessed from the U. S. Historical Climate Network (USHCN):
 The page looks like this:
 
 > ![image](https://user-images.githubusercontent.com/44687173/155847493-81669250-5255-49f3-9481-8b0de703492a.png)
+
+> Index of the U. S. Historical Climate Data (USHCN) Online
 
 Choose a working folder on your computer to download the files:
 
@@ -26,11 +30,15 @@ After extracting the archives, the directory structure may vary based on the met
 
 > ![image](https://user-images.githubusercontent.com/44687173/155848322-078cd7ce-952c-4029-aecd-ecd3dfb895c5.png)
 
+> An example of what the download folder may look like locally depending on where the user chooses to place the data
+
 ## Running the Program
 
 From the command prompt, change the directory to your working folder and run the program like this:
 
 > ![image](https://user-images.githubusercontent.com/44687173/155848493-774e4a06-33e3-43c9-ad86-8c286abeea40.png)
+
+> A simple command that presumes the application is within your execution path and the command window is directed at the working directory.
 
 If CommandHistory.EXE is not in your path, you will need to enter the full pathname to the program. The first parameter is "." in this case because we changed the directory to the location of the data. The second parameter is not required because the "ushcn-v2.5-stations.txt" text file is the default name.
 
@@ -74,19 +82,35 @@ The column names and their description are as follows:
 
 > ![image](http://wtblock.org/downloads/USHCN%20Raw%20Data%20Percent%20of%20Days%20Greater%20Than%2090%20DegF.png)
 
+> This plot represents the raw temperature data, indicating the percentage of days since 1895 with temperatures surpassing 90 degrees Fahrenheit. Key peaks are labeled to facilitate comparison with NOAA's adjusted data in the subsequent image.
+
 > ![image](http://wtblock.org/downloads/USHCN%20Modified%20Data%20Percent%20of%20Days%20Greater%20Than%2090%20DegF.png)
+
+> This graph depicts the NOAA-adjusted temperature data, showing the percentage of days since 1895 with temperatures exceeding 90 degrees Fahrenheit. Notable peaks are marked for easy comparison with the unmodified data in the preceding image.
 
 > ![image](http://wtblock.org/downloads/USHCN%20Raw%20Data%20Maximum%20Temperature%20DegF.png)
 
+> The plot depicts raw temperature data, showing the annual maximum temperatures in degrees Fahrenheit since 1895. Key peaks are marked for easy comparison with NOAA's adjusted temperature data presented in the following image.
+
 > ![image](http://wtblock.org/downloads/USHCN%20Modified%20Data%20Maximum%20Temperature%20DegF.png)
+
+> The chart illustrates the adjusted temperature data from NOAA, highlighting the annual maximum temperatures in degrees Fahrenheit from 1895 onwards. Notable peaks are indicated to facilitate comparison with the unadjusted temperature data shown in the preceding image.
 
 > ![image](http://wtblock.org/downloads/USHCN%20Raw%20Data%20Average%20Temperature%20DegF.png)
 
+> The chart illustrates unadjusted temperature data, displaying the annual average temperatures in degrees Fahrenheit from 1895 onwards. Notable peaks are highlighted to facilitate comparison with the NOAA's adjusted temperature data, which is shown in the subsequent image.
+
 > ![image](http://wtblock.org/downloads/USHCN%20Modified%20Data%20Average%20Temperature%20DegF.png)
+
+> The chart presents NOAA's adjusted temperature data, emphasizing the annual average temperatures in degrees Fahrenheit starting from 1895. It marks significant peaks to aid in comparing with the unadjusted temperature data depicted in the previous image.
 
 > ![image](http://wtblock.org/downloads/USHCN%20Raw%20Data%20Minimum%20Temperature%20DegF.png)
 
+> The chart presents unadjusted temperature data, displaying the annual minimum temperatures in degrees Fahrenheit starting from 1895. It highlights significant peaks to aid in comparing with NOAA's adjusted temperature data, depicted in the following image.
+
 > ![image](http://wtblock.org/downloads/USHCN%20Modified%20Data%20Minimum%20Temperature%20DegF.png)
+
+> The chart displays NOAA's adjusted temperature data, highlighting the annual minimum temperatures in degrees Fahrenheit since 1895. It identifies notable peaks to facilitate comparison with the unadjusted temperature data shown in the preceding image.
 
 ### The Last Two Images are Interesting
 
@@ -94,7 +118,11 @@ The images depict the transformation of "raw" data into "FLs.52j" data, which is
 
 > ![image](http://wtblock.org/downloads/USHCN%20Delta%20Maximum%20Temperatures%20Between%20Modified%20and%20Raw%20Data.png)
 
+> The image illustrates the adjustments made by NOAA to the raw maximum temperature records for consistency with their computational models. It shows a plot where the raw data is subtracted from the adjusted data, demonstrating that older temperatures have been adjusted to appear colder and more recent temperatures adjusted to appear warmer.
+
 > ![image](http://wtblock.org/downloads/USHCN%20Delta%20Percent%20of%20Days%20Over%2090%20Degrees%20Fahrenheit%20Between%20Modified%20and%20Raw%20Data.png)
+
+> The image depicts the modifications NOAA has applied to the raw temperature records, specifically the percentage of days exceeding 90 degrees Fahrenheit, to align with their computational models. It presents a plot where the adjusted data is compared to the raw data, indicating that historical values have been altered to seem cooler, while more contemporary values have been altered to seem warmer.
 
 ## Conclusion
 
